@@ -1,52 +1,82 @@
-​<!DOCTYPE html>
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hello World</title>
+<title>मेरा ब्लॉग</title>
 <style>
-body {
-font-family: Arial, sans-serif;
-background-color: #f4f6f8;
-color: #222222;
-display: flex;
-justify-content: center;
-align-items: center;
-min-height: 100vh;
-margin: 0;
-}
-.container {
-background-color: #ffffff;
-padding: 2rem;
-border-radius: 10px;
-box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-text-align: center;
-max-width: 400px;
-}
-h1 {
-color: #1a73e8;
-margin-bottom: 0.5rem;
-}
-p {
-font-size: 1.1rem;
-margin-bottom: 1.5rem;
-}
-a {
-display: inline-block;
-padding: 0.6rem 1.2rem;
-background-color: #1a73e8;
-color: #ffffff;
-text-decoration: none;
-border-radius: 6px;
-}
-a:hover {
-background-color: #1558b0;
-}
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+  }
+  header {
+    background-color: #1a73e8;
+    color: #ffffff;
+    padding: 1.5rem;
+    text-align: center;
+  }
+  nav {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  nav a {
+    color: #333;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-weight: bold;
+  }
+  nav a:hover {
+    color: #1a73e8;
+  }
+  main {
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  article {
+    margin-bottom: 2rem;
+    background: #ffffff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  }
+  article h2 {
+    color: #1a73e8;
+    margin-top: 0;
+  }
+  footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #333;
+    color: #ffffff;
+    
+    margin-top: 2rem;
+  }
 </style>
 </head>
 <body>
-​<h1>Hello World</h1>
-​यह मेरी पहली वेबसाइट है
-​<a href="https://example.com">यह एक लिंक है</a>
-​</body>
+<header>
+  <h1>मेरा ब्लॉग</h1>
+  <p>रोज़मर्रा के विचारों और कहानियों का संग्रह</p>
+</header>
+<nav>
+  <a href="#">होम</a>
+  <a href="#">मेरे बारे में</a>
+  <a href="#">संपर्क</a>
+</nav>
+<main>
+  <article>
+    <h2>ब्लॉग पोस्ट 1: मेरी पहली वेबसाइट</h2>
+    <p>नमस्ते! यह मेरा पहला ब्लॉग पोस्ट है, जहाँ मैं अपनी वेबसाइट बनाने का अनुभव साझा कर रहा हूँ। यह प्रक्रिया काफ़ी रोमांचक रही है।</p>
+  </article>
+</main>
+<footer>
+  <p>&copy; 2026 मेरा ब्लॉग। सभी अधिकार सुरक्षित।</p>
+</footer>
+</body>
 </html>
